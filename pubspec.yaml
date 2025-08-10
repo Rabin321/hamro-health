@@ -77,6 +77,10 @@ flutter:
   assets:
     - assets/images/
     - assets/images/icons/
+    - assets/images/icons/overview.svg
+    - assets/images/icons/medicall.svg
+    - assets/images/icons/report.svg
+    - assets/images/icons/graph.svg
   #   - images/a_dot_ham.jpeg
 
   # An image asset can refer to one or more resolution-specific "variants", see

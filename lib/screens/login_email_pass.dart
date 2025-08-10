@@ -157,12 +157,14 @@ class _LoginState extends State<Login> {
                             onPressed: () {
                               if (_loginFormKey.currentState!.validate()) {
                                 log("email: ${emailController.text}, password: ${passwordController.text}");
-                                BlocProvider.of<LoginCubit>(context).login(
-                                  context: context,
-                                  type: "email",
-                                  email: emailController.text,
-                                  password: passwordController.text,
-                                );
+                                Navigator.pushReplacementNamed(
+                                    context, AppRoutes.customBottomNavbar);
+                                // BlocProvider.of<LoginCubit>(context).login(
+                                //   context: context,
+                                //   type: "email",
+                                //   email: emailController.text,
+                                //   password: passwordController.text,
+                                // );
                               }
                             },
                             style: ElevatedButton.styleFrom(

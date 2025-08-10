@@ -29,5 +29,13 @@ class AppImagePath {
   static const String addIcon = 'assets/images/icons/addIcon.svg';
   static const String editIcon = 'assets/images/icons/editIcon.svg';
 
+  static const String overview = 'assets/images/icons/overview.svg';
+
+  static const String medicall = 'assets/images/icons/medicall.svg';
+
+  static const String report = 'assets/images/icons/report.svg';
+
+  static const String graph = 'assets/images/icons/graph.svg';
+
 //
 }

@@ -26,7 +26,7 @@ class _CustomBottomNavBarState extends State<CustomBottomNavBar> {
     const CalenderScreen(),
     const ChatScreen(),
     const Events(),
-    const Profile(),
+    Profile(),
   ];
 
   final PageController _pageController = PageController();

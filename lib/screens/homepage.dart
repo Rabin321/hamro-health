@@ -195,7 +195,7 @@ class _HomePageState extends State<HomePage> {
                                   color: Colors.white,
                                   fontSize: 22.sp,
                                   fontWeight: FontWeight.w500)),
-                          Text("Managing $name's Health Care",
+                          Text("Managing Sugam Limbu's's Health Care",
                               style: TextStyle(
                                   color: Colors.grey[200], fontSize: 14.sp)),
                           SizedBox(height: 20.h),
@@ -221,7 +221,7 @@ class _HomePageState extends State<HomePage> {
                                         CrossAxisAlignment.start,
                                     children: [
                                       Text(
-                                        name,
+                                        "Sugam Limbu",
                                         style: TextStyle(
                                             fontSize: 16.sp,
                                             letterSpacing: 1,
@@ -230,7 +230,7 @@ class _HomePageState extends State<HomePage> {
                                       ),
                                       SizedBox(height: 4.h),
                                       Text(
-                                        "DOB: $dob",
+                                        "DOB: 2072/01/01",
                                         style: TextStyle(
                                             fontSize: 12.sp,
                                             letterSpacing: 1,

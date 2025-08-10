@@ -58,7 +58,7 @@ class AppRouter {
       case AppRoutes.calenderScreen:
         return _transitionTo(const CalenderScreen());
       case AppRoutes.profile:
-        return _transitionTo(const Profile());
+        return _transitionTo(Profile());
       case AppRoutes.events:
         return _transitionTo(const Events());
       case AppRoutes.emergencyInfoScreen:

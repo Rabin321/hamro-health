@@ -1,5 +1,7 @@
 class ApiConstants {
-  static const String baseUrl = "http://192.168.100.20:8001/api/";
+  static const String baseUrl = "https://doctorhomecare.com.np/";
+
+  // static const String baseUrl = "http://192.168.100.20:8001/api/";
   static const String login = "login";
   static const String getUserData = "user";
   static const String recentUpdates = "student/recent-updates";
